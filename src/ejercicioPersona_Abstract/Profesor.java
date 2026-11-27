@@ -4,6 +4,8 @@
  */
 package ejercicioPersona;
 
+import ejercicioPersona_Abstract.Persona;
+
 /**
  *
  * @author Usuario
